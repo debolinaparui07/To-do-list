@@ -15,7 +15,7 @@ const App = () => {
 
   return (
     <>
-      <h1>To Do List</h1>
+      <h2>To Do List</h2>
       <>
        {<input type='text' value={text} onChange={handlechange}></input> /*to transfer the data to js from html */}
        <button onClick={handleadd}>Add</button>
